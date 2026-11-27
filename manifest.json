@@ -56,9 +56,9 @@
       "sha256": "dc6a802cc7b7a2597d90b5b14e19b3be767bbd2a02d7ef0f63c9d966a053d268"
     },
     {
-      "bytes": 37527,
+      "bytes": 38081,
       "path": "clash/cn-ip.mrs",
-      "sha256": "895fd8e055ce9b26c297571c5244c2a314a1e2184122bd3b83276be75e0befb1"
+      "sha256": "16c329b9450dad35130b153aa126bcedd2359abd2f686454f4e154cf61a61778"
     },
     {
       "bytes": 37,
@@ -393,7 +393,7 @@
       "sha256": "48d3635804ccaebc370ad7c6044a8440a9fa1404236c18696ca5c44b126e8236"
     }
   ],
-  "artifactsCommit": "db19c52ce2b2bf0282ac1b4fb40e3a83028c0875",
-  "privateCommit": "e3cbfe2a3725a3231a2bd458d904aed181796225",
+  "artifactsCommit": "4933839b50d9c622a3a5bce3b0d1081302a30844",
+  "privateCommit": "45f18ecc65891af3d174769b2184c231f3fde159",
   "schema": 1
 }
