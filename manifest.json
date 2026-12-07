@@ -189,13 +189,13 @@
       "sha256": "4c773b0c834dcfda27e5e9f4289e52bc37abe915081da80f378b3e3385d26369"
     },
     {
-      "bytes": 74,
+      "bytes": 335,
       "kinds": {
-        "DOMAIN-SUFFIX": 2
+        "DOMAIN-SUFFIX": 11
       },
       "path": "clash/us.yaml",
-      "rules": 2,
-      "sha256": "aecc736de3293cc1594111bae0772ede00b761e4134c3abbb9a971f3dc5eb284"
+      "rules": 11,
+      "sha256": "bfcd8fbcec696fa007269d67616e9b0f26bf6b1b37d0a2dc74b7ad6ddce3400b"
     },
     {
       "bytes": 26616,
@@ -384,16 +384,16 @@
       "sha256": "6b28baa162716c197f74ff12084e42842e71ede7bfdc30a98162ade35e0daa69"
     },
     {
-      "bytes": 116,
+      "bytes": 341,
       "kinds": {
-        "DOMAIN-SUFFIX": 2
+        "DOMAIN-SUFFIX": 11
       },
       "path": "surge/us.list",
-      "rules": 2,
-      "sha256": "48d3635804ccaebc370ad7c6044a8440a9fa1404236c18696ca5c44b126e8236"
+      "rules": 11,
+      "sha256": "be38d90f3b8d5d0619ff7908c4bfd7fc51080995670c7c1eb2373b5c9106cc84"
     }
   ],
-  "artifactsCommit": "04545b20dd063c4e958c24691c83669ee4d8cea4",
-  "privateCommit": "a35e7eae199a6d9ec8831ba764eaddfc7d7659c5",
+  "artifactsCommit": "b22098563dba6ab0dd6e6aa04d1de2a37764995f",
+  "privateCommit": "850290382c2d865c427a3bb4be0964da452a47cc",
   "schema": 1
 }
