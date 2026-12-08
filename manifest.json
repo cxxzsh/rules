@@ -1,27 +1,26 @@
 {
   "artifacts": [
     {
-      "bytes": 23539,
+      "bytes": 7848,
       "kinds": {
-        "DOMAIN-KEYWORD": 276,
-        "IP-CIDR": 486,
-        "IP-CIDR6": 3
+        "DOMAIN": 154,
+        "DOMAIN-SUFFIX": 713
       },
-      "path": "clash/ads.yaml",
-      "rules": 765,
-      "sha256": "8889d57d33de82a67438b7ecab8a873dd7a762a139102fe82878e6b57a20ad90"
+      "path": "clash/ads.mrs",
+      "rules": 867,
+      "sha256": "f071e34ee3ca16d244b49a89e4c2da17fd8405fce6e9f7347f0ca93edcaf7c16"
     },
     {
-      "bytes": 2696,
+      "bytes": 2767,
       "kinds": {
         "DOMAIN": 11,
         "DOMAIN-KEYWORD": 5,
-        "DOMAIN-SUFFIX": 61,
+        "DOMAIN-SUFFIX": 63,
         "PROCESS-NAME": 1
       },
       "path": "clash/ai.yaml",
-      "rules": 78,
-      "sha256": "b66741934de9062fe697e0c4958715749a1ce4b51e9298e9298a0f33f5b62db5"
+      "rules": 80,
+      "sha256": "4812e0112b276217f56180c63673fff44c5cf4cbf9adf564f763c20232be5386"
     },
     {
       "bytes": 1679,
@@ -33,31 +32,34 @@
       "sha256": "8e0dd601a6b0b3f099d8d956e2bd883a3d6476c280da53a9a8bd5eeca7171772"
     },
     {
-      "bytes": 56775,
+      "bytes": 64,
       "kinds": {
-        "DOMAIN": 9,
-        "DOMAIN-KEYWORD": 7,
-        "DOMAIN-SUFFIX": 1549,
-        "IP-CIDR": 10,
-        "IP-CIDR6": 3,
-        "PROCESS-NAME": 13
+        "IP-CIDR": 1,
+        "IP-CIDR6": 1
       },
-      "path": "clash/apple.yaml",
-      "rules": 1591,
-      "sha256": "84edc23f2d412bf006db2c4fe1b346c22dd365915f468ad274e4e8b96e5a8860"
+      "path": "clash/apple-ip.mrs",
+      "rules": 2,
+      "sha256": "db76a1f1dbca8050a843c4c969c5964298a2ce1018862430ed2fd3e6aa5d4142"
     },
     {
-      "bytes": 113458,
+      "bytes": 16568,
       "kinds": {
-        "DOMAIN": 17,
-        "DOMAIN-KEYWORD": 8,
-        "DOMAIN-SUFFIX": 3646,
-        "IP-CIDR": 17,
-        "IP-CIDR6": 4
+        "DOMAIN": 251,
+        "DOMAIN-SUFFIX": 1416
       },
-      "path": "clash/china.yaml",
-      "rules": 3692,
-      "sha256": "2abad36feb1d05b356d2bd94fb2dfe738fb027b8bf9cd6868a22cb31318c30ba"
+      "path": "clash/apple.mrs",
+      "rules": 1667,
+      "sha256": "6f74785a97fc5e22b9cd722df4a53fb6cf103893d086038c3d412ab2586d57a4"
+    },
+    {
+      "bytes": 534010,
+      "kinds": {
+        "DOMAIN": 11,
+        "DOMAIN-SUFFIX": 110309
+      },
+      "path": "clash/china.mrs",
+      "rules": 110320,
+      "sha256": "91809b6398f7bdf0bbd05c7ccba35edc9f5982fc588b2bbe584c9049889b2068"
     },
     {
       "bytes": 24653,
@@ -93,14 +95,14 @@
       "sha256": "65ba30446d2d2832d7324d8e86ea37cd6147587d1e355be2527e316f8c1c0439"
     },
     {
-      "bytes": 1037,
+      "bytes": 845,
       "kinds": {
-        "DOMAIN-KEYWORD": 1,
-        "DOMAIN-SUFFIX": 29
+        "DOMAIN": 32,
+        "DOMAIN-SUFFIX": 32
       },
-      "path": "clash/github.yaml",
-      "rules": 30,
-      "sha256": "e1aaf6b4ee8650555ecc0a10aec14c0f66edef9b23f15a4c98901f4dc6a6c4e9"
+      "path": "clash/github.mrs",
+      "rules": 64,
+      "sha256": "f3477aafe0afac040f5082acd783362c48ec2df35241e177c93557982bba087a"
     },
     {
       "bytes": 94,
@@ -112,54 +114,53 @@
       "sha256": "22192c39ebdedc38f92e1f5cafca2303ab8f8148b5042c77d1513038d42c4af5"
     },
     {
-      "bytes": 1310,
+      "bytes": 133,
       "kinds": {
-        "DOMAIN": 15,
-        "IP-CIDR": 26
+        "DOMAIN": 12
       },
-      "path": "clash/google-fcm.yaml",
-      "rules": 41,
-      "sha256": "4c61f26687e30d465196c6f424bb6f17f59aedb7824b88135ffa14d9a87113ac"
+      "path": "clash/google-fcm.mrs",
+      "rules": 12,
+      "sha256": "7196a82539722cdaa8454f821a8ac903b9df89d6f25009667f0ffa083b006cd9"
     },
     {
-      "bytes": 22331,
+      "bytes": 7327,
       "kinds": {
-        "DOMAIN": 1,
-        "DOMAIN-KEYWORD": 5,
-        "DOMAIN-SUFFIX": 684,
-        "IP-CIDR": 2,
-        "PROCESS-NAME": 6
+        "DOMAIN": 223,
+        "DOMAIN-SUFFIX": 617
       },
-      "path": "clash/google.yaml",
-      "rules": 698,
-      "sha256": "8b583c339b514d459ca265e914867eeb8304a3971aa61f6fde5fe87cbab27745"
+      "path": "clash/google.mrs",
+      "rules": 840,
+      "sha256": "ad0c9d6495a2f67c339f013e33c954e7c3fb77a842d1d3daaffdc266ac196184"
     },
     {
-      "bytes": 80369,
+      "bytes": 872,
       "kinds": {
-        "DOMAIN": 13,
-        "DOMAIN-KEYWORD": 12,
-        "DOMAIN-SUFFIX": 1033,
-        "IP-ASN": 1,
-        "IP-CIDR": 1148,
-        "IP-CIDR6": 5,
-        "PROCESS-NAME": 5
+        "IP-CIDR": 133,
+        "IP-CIDR6": 133
       },
-      "path": "clash/media.yaml",
-      "rules": 2217,
-      "sha256": "1d4e9563fc43f36b5349516a48e655f5f768ba2589ddced74b3d3e712583ede9"
+      "path": "clash/media-ip.mrs",
+      "rules": 266,
+      "sha256": "22a1742e2e7644cdb793fcc257d7d55b0d22a49e1ffbc77bd1a3bbed93c7e073"
     },
     {
-      "bytes": 22967,
+      "bytes": 10284,
       "kinds": {
-        "DOMAIN": 1,
-        "DOMAIN-KEYWORD": 4,
-        "DOMAIN-SUFFIX": 662,
-        "PROCESS-NAME": 2
+        "DOMAIN": 24,
+        "DOMAIN-SUFFIX": 1076
       },
-      "path": "clash/microsoft.yaml",
-      "rules": 669,
-      "sha256": "094b6b0e62ac0c60d087493106ed1c4f8af2cd35e99b6e591be67be3d5fe837e"
+      "path": "clash/media.mrs",
+      "rules": 1100,
+      "sha256": "a0e8abf7a4571989333a8cffed78cc83351db0a4922e9526ea8509dfd48759cc"
+    },
+    {
+      "bytes": 7126,
+      "kinds": {
+        "DOMAIN": 88,
+        "DOMAIN-SUFFIX": 598
+      },
+      "path": "clash/microsoft.mrs",
+      "rules": 686,
+      "sha256": "e83e1163fe5fec41f2242112922ac3d96476faf00998d2f528df797e9179ce7a"
     },
     {
       "bytes": 236,
@@ -172,40 +173,43 @@
       "sha256": "df452ab1bfb572f366f00001fa4525f16f137dc670aed2c60af0100dc397d3ec"
     },
     {
-      "bytes": 569,
+      "bytes": 346,
       "kinds": {
-        "DOMAIN": 12,
-        "DOMAIN-SUFFIX": 5
+        "DOMAIN": 3,
+        "DOMAIN-SUFFIX": 16
       },
-      "path": "clash/steam-cn.yaml",
-      "rules": 17,
-      "sha256": "f1af43d32ea513fc9097b92241330025a2ab04b16d446e5ea554d97829fc0d8e"
+      "path": "clash/steam-cn.mrs",
+      "rules": 19,
+      "sha256": "fd88dd091178deb2881b1f3be35d0bd0d0e92d912104e989b8b348e9d607e8d9"
     },
     {
-      "bytes": 2534,
+      "bytes": 637,
       "kinds": {
-        "DOMAIN-KEYWORD": 3,
-        "DOMAIN-SUFFIX": 54,
-        "IP-CIDR": 12
+        "DOMAIN": 16,
+        "DOMAIN-SUFFIX": 26
       },
-      "path": "clash/steam.yaml",
-      "rules": 69,
-      "sha256": "78c9b14f28e032d69988698dd1deee4e01751d36cdfd839faf8503fde5a15c61"
+      "path": "clash/steam.mrs",
+      "rules": 42,
+      "sha256": "3e96e79cc11c5df3026cf51b5130c7a565c76e25eafdc6d96500d45f33d598a3"
     },
     {
-      "bytes": 1342,
+      "bytes": 145,
       "kinds": {
-        "DOMAIN": 2,
-        "DOMAIN-KEYWORD": 1,
-        "DOMAIN-SUFFIX": 22,
-        "IP-ASN": 5,
-        "IP-CIDR": 6,
-        "IP-CIDR6": 4,
-        "PROCESS-NAME": 6
+        "IP-CIDR": 8,
+        "IP-CIDR6": 4
       },
-      "path": "clash/telegram.yaml",
-      "rules": 46,
-      "sha256": "4c773b0c834dcfda27e5e9f4289e52bc37abe915081da80f378b3e3385d26369"
+      "path": "clash/telegram-ip.mrs",
+      "rules": 12,
+      "sha256": "d121af95b9aeca3d8c29b2112d5e6685b2a6716383df8ae31b5fbb3408c527b3"
+    },
+    {
+      "bytes": 274,
+      "kinds": {
+        "DOMAIN-SUFFIX": 21
+      },
+      "path": "clash/telegram.mrs",
+      "rules": 21,
+      "sha256": "ffa4d1d3e8649965e529c1c570d8add75a0d6f70aa8503ece8add841ce48c0e7"
     },
     {
       "bytes": 571,
@@ -217,28 +221,25 @@
       "sha256": "cd63432df7d05c9e842176f49c34f148709d5d912a933b25639515d486689755"
     },
     {
-      "bytes": 26562,
+      "bytes": 26235,
       "kinds": {
-        "AND": 1,
-        "DOMAIN-KEYWORD": 276,
-        "IP-CIDR": 486,
-        "IP-CIDR6": 3,
-        "URL-REGEX": 14
+        "DOMAIN": 154,
+        "DOMAIN-SUFFIX": 713
       },
       "path": "surge/ads.list",
-      "rules": 780,
-      "sha256": "e0bc2689fc7aa8924447904a364606b36b8b2795122b76386d061b9bf0ee76e4"
+      "rules": 867,
+      "sha256": "3999d4c867a2036a6d25fc478642993363f94490417f2912b934f3e9688e1c9b"
     },
     {
-      "bytes": 2410,
+      "bytes": 2473,
       "kinds": {
         "DOMAIN": 11,
         "DOMAIN-KEYWORD": 5,
-        "DOMAIN-SUFFIX": 61
+        "DOMAIN-SUFFIX": 63
       },
       "path": "surge/ai.list",
-      "rules": 77,
-      "sha256": "1ca8e2a8923488d38f8faabecfc78f6bcef8f3c25e47cbd527a84ce1776a8b17"
+      "rules": 79,
+      "sha256": "198a43fd1c868c872cc24982517724745aa7f560080cc1ac59bef03ccbfa64ae"
     },
     {
       "bytes": 1529,
@@ -250,33 +251,26 @@
       "sha256": "59b76b031a2002ec008fdce1464124f514ab5dbe99d783b44aaac711e31f37f2"
     },
     {
-      "bytes": 51008,
+      "bytes": 53422,
       "kinds": {
-        "DOMAIN": 9,
-        "DOMAIN-KEYWORD": 7,
-        "DOMAIN-SUFFIX": 1549,
-        "IP-CIDR": 10,
-        "IP-CIDR6": 3,
-        "PROCESS-NAME": 13,
-        "USER-AGENT": 23
+        "DOMAIN": 251,
+        "DOMAIN-SUFFIX": 1416,
+        "IP-CIDR": 1,
+        "IP-CIDR6": 1
       },
       "path": "surge/apple.list",
-      "rules": 1614,
-      "sha256": "eb919e930f5dc9745b94b170aa2328878220f5b033c21eec5ccbc0bfa6be13c7"
+      "rules": 1669,
+      "sha256": "624a7c0c4f1e561ebce0e38f970a0d7c8d5cd721905cedbe31cdb9b02015f9cf"
     },
     {
-      "bytes": 99559,
+      "bytes": 1505591,
       "kinds": {
-        "DOMAIN": 17,
-        "DOMAIN-KEYWORD": 8,
-        "DOMAIN-SUFFIX": 3646,
-        "IP-CIDR": 17,
-        "IP-CIDR6": 4,
-        "USER-AGENT": 30
+        "DOMAIN": 11,
+        "DOMAIN-SUFFIX": 110309
       },
       "path": "surge/china.list",
-      "rules": 3722,
-      "sha256": "15271201c2a9936abf470bf13cc8dd2be7edba3266514f73cdc74c1a89a4dd70"
+      "rules": 110320,
+      "sha256": "5fca4f1431a80c183d7f7683b737493b2f6bb30da3ef87136a4ee993362f14b4"
     },
     {
       "bytes": 546,
@@ -307,14 +301,14 @@
       "sha256": "388a05cf1ad54f73ab11fcfac7ef8e3a05e254f9e80d19398cbab28c72c99081"
     },
     {
-      "bytes": 967,
+      "bytes": 2605,
       "kinds": {
-        "DOMAIN-KEYWORD": 1,
-        "DOMAIN-SUFFIX": 29
+        "DOMAIN": 32,
+        "DOMAIN-SUFFIX": 32
       },
       "path": "surge/github.list",
-      "rules": 30,
-      "sha256": "0bfa24eb603b991fc0991ee9534a8280bfcb5bbd7249156bbb9f9331cf6b8172"
+      "rules": 64,
+      "sha256": "660bef6df5c40efaf9113256949543f46660042c631b5b2e1bf6e9bb75fe7b8a"
     },
     {
       "bytes": 132,
@@ -326,94 +320,77 @@
       "sha256": "a46388057d73b7df19bf54f794d7661ac6bc0690be7dadb617712c7f79726451"
     },
     {
-      "bytes": 1482,
+      "bytes": 400,
       "kinds": {
-        "DOMAIN": 15,
-        "IP-CIDR": 26
+        "DOMAIN": 12
       },
       "path": "surge/google-fcm.list",
-      "rules": 41,
-      "sha256": "1d7664de81ba7f0e2a39d4abe62b67fedf5273db9f6b32315dddfc1f01c572ae"
+      "rules": 12,
+      "sha256": "250e3f19707076b2a8c431d7c99193302c90e12c83f3b437ea257ade42601ec0"
     },
     {
-      "bytes": 19684,
+      "bytes": 23420,
       "kinds": {
-        "DOMAIN": 1,
-        "DOMAIN-KEYWORD": 5,
-        "DOMAIN-SUFFIX": 684,
-        "IP-CIDR": 2,
-        "PROCESS-NAME": 5,
-        "USER-AGENT": 3
+        "DOMAIN": 223,
+        "DOMAIN-SUFFIX": 617
       },
       "path": "surge/google.list",
-      "rules": 700,
-      "sha256": "8cb82983b0fcf520ae5ee0364b6019d50ecea66aa7a2a1572b42de104546ead5"
+      "rules": 840,
+      "sha256": "de3aefa3af2e3ad0553ea710580cd05caecc23a7ea61ada326363d71e810fab7"
     },
     {
-      "bytes": 72220,
+      "bytes": 42584,
       "kinds": {
-        "DOMAIN": 13,
-        "DOMAIN-KEYWORD": 12,
-        "DOMAIN-SUFFIX": 1033,
-        "IP-ASN": 1,
-        "IP-CIDR": 1148,
-        "IP-CIDR6": 5,
-        "PROCESS-NAME": 5,
-        "USER-AGENT": 11
+        "DOMAIN": 24,
+        "DOMAIN-SUFFIX": 1076,
+        "IP-CIDR": 133,
+        "IP-CIDR6": 133
       },
       "path": "surge/media.list",
-      "rules": 2228,
-      "sha256": "fcc86c85732ae2d44e3e5d3c4f166abe2d52a0bdf95876139914c0e2a6f84452"
+      "rules": 1366,
+      "sha256": "3cd38d3ff5b00f787c387bc17da48b2be91dc2535b58b6b2947949ea3fd99b3e"
     },
     {
-      "bytes": 20411,
+      "bytes": 21621,
       "kinds": {
-        "DOMAIN": 1,
-        "DOMAIN-KEYWORD": 4,
-        "DOMAIN-SUFFIX": 662,
-        "PROCESS-NAME": 2,
-        "USER-AGENT": 3
+        "DOMAIN": 88,
+        "DOMAIN-KEYWORD": 3,
+        "DOMAIN-SUFFIX": 598
       },
       "path": "surge/microsoft.list",
-      "rules": 672,
-      "sha256": "57b0b4de2c0e1c5c3e4ff17b83387b945601116f4029466b4e1554b2632ce036"
+      "rules": 689,
+      "sha256": "3f21782748e3a9bdd9993c6f236beb69a1181e43e0f832e0e7a6a808371f96ff"
     },
     {
-      "bytes": 551,
+      "bytes": 680,
       "kinds": {
-        "DOMAIN": 12,
-        "DOMAIN-SUFFIX": 5
+        "DOMAIN": 3,
+        "DOMAIN-SUFFIX": 16
       },
       "path": "surge/steam-cn.list",
-      "rules": 17,
-      "sha256": "6ec3ec862bc91f25c46fd143fae48c435b443cfa5c3d75affbbedbdda3fb39e8"
+      "rules": 19,
+      "sha256": "91c921e8826311f67c6dc1666b5dee838504d9882d1b4fc892774b6a0c3482ad"
     },
     {
-      "bytes": 2440,
+      "bytes": 1462,
       "kinds": {
-        "DOMAIN-KEYWORD": 3,
-        "DOMAIN-SUFFIX": 54,
-        "IP-CIDR": 12
+        "DOMAIN": 16,
+        "DOMAIN-SUFFIX": 26
       },
       "path": "surge/steam.list",
-      "rules": 69,
-      "sha256": "78ad85ee2117e50fb0369bee8f5d1af867eb4f8442e04ff9aa79909d579037f5"
+      "rules": 42,
+      "sha256": "47591ce426c8f1eda124e125c25163d1b1ecb8296f8a93a9e26d9292641e46c7"
     },
     {
-      "bytes": 1483,
+      "bytes": 1030,
       "kinds": {
-        "DOMAIN": 2,
-        "DOMAIN-KEYWORD": 1,
-        "DOMAIN-SUFFIX": 22,
-        "IP-ASN": 5,
-        "IP-CIDR": 6,
-        "IP-CIDR6": 4,
-        "OR": 1,
-        "PROCESS-NAME": 5
+        "DOMAIN-SUFFIX": 21,
+        "IP-CIDR": 8,
+        "IP-CIDR6": 4
       },
       "path": "surge/telegram.list",
-      "rules": 46,
-      "sha256": "6b28baa162716c197f74ff12084e42842e71ede7bfdc30a98162ade35e0daa69"
+      "rules": 33,
+      "sha256": "5349459a89c43285cd68e3812818bb57780d363858d1fffd4cb772c07f4f980b"
     },
     {
       "bytes": 549,
@@ -425,7 +402,27 @@
       "sha256": "1d0e38c4b85c1ca99d17c0a71bf8b018a609a0fe647a056eaaf3473108c8b5d8"
     }
   ],
-  "artifactsCommit": "f512b32c01eff3c53119bec3446b0d59e30127f7",
-  "privateCommit": "72be91684b0c5f131e596e003ea136724707c2dc",
+  "artifactsCommit": "65192b911620c430282d5a5fbfd8c108a80616f2",
+  "privateCommit": "69e17264ca6a665eafe82ea975b198fcf4662ca5",
+  "ruleOrder": [
+    "finance",
+    "direct",
+    "ai",
+    "us",
+    "crypto",
+    "ads",
+    "app-clean",
+    "global",
+    "telegram",
+    "google-fcm",
+    "media",
+    "github",
+    "google",
+    "apple",
+    "microsoft",
+    "steam-cn",
+    "steam",
+    "china"
+  ],
   "schema": 1
 }
