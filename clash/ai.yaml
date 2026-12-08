@@ -46,6 +46,31 @@ payload:
   - DOMAIN-SUFFIX,cohere.com
   - DOMAIN-SUFFIX,x.ai
   - DOMAIN-SUFFIX,grok.com
+  - DOMAIN-SUFFIX,ampcode.com
+  - DOMAIN-SUFFIX,ampcodestatus.com
+  - DOMAIN-SUFFIX,codeium.com
+  - DOMAIN-SUFFIX,codeiumdata.com
+  - DOMAIN-SUFFIX,windsurf.com
+  - DOMAIN-SUFFIX,cursor-cdn.com
+  - DOMAIN-SUFFIX,devin.ai
+  - DOMAIN-SUFFIX,devinapps.com
+  - DOMAIN-SUFFIX,devinusercontent.com
+  - DOMAIN-SUFFIX,deepwiki.com
+  - DOMAIN-SUFFIX,meta.ai
+  - DOMAIN-SUFFIX,oaistatsig.com
+  - DOMAIN-SUFFIX,mistralai.com
+  - DOMAIN-SUFFIX,hf.co
+  - DOMAIN-SUFFIX,opencode.ai
+  - DOMAIN-SUFFIX,factory.ai
+  - DOMAIN-SUFFIX,cline.bot
+  - DOMAIN-SUFFIX,fireworks.ai
+  - DOMAIN-SUFFIX,ollama.com
+  - DOMAIN-SUFFIX,ollama.ai
+  - DOMAIN-SUFFIX,minimax.io
+  - DOMAIN-SUFFIX,hailuo.ai
+  - DOMAIN-SUFFIX,hailuoai.video
+  - DOMAIN-SUFFIX,kimi.ai
+  - DOMAIN-SUFFIX,moonshot.ai
   - DOMAIN-KEYWORD,anthropic
   - DOMAIN-KEYWORD,claude
   - DOMAIN-KEYWORD,openai
