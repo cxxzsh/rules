@@ -12,16 +12,16 @@
       "sha256": "ec8002a1ccc86364ae558a63c74e302c796be0a71d44ee90d1d1a1a77c87591c"
     },
     {
-      "bytes": 1362,
+      "bytes": 1937,
       "kinds": {
-        "DOMAIN": 3,
+        "DOMAIN": 11,
         "DOMAIN-KEYWORD": 5,
-        "DOMAIN-SUFFIX": 33,
+        "DOMAIN-SUFFIX": 36,
         "PROCESS-NAME": 1
       },
       "path": "clash/ai.yaml",
-      "rules": 42,
-      "sha256": "a2103ebf886848170fd1c67c7c599af6846d66176b06f7292dd3f490e1db5a00"
+      "rules": 53,
+      "sha256": "19bb6ba6d09c1a7b191fe14e955a71637e3f0ca435589f5cf17bf7d18852d2dd"
     },
     {
       "bytes": 1853,
@@ -211,15 +211,15 @@
       "sha256": "00acb141f0297e8989516ce9aab8a7efd0fcccd16a0677df0472d635e65bc8e1"
     },
     {
-      "bytes": 1220,
+      "bytes": 1751,
       "kinds": {
-        "DOMAIN": 3,
+        "DOMAIN": 11,
         "DOMAIN-KEYWORD": 5,
-        "DOMAIN-SUFFIX": 33
+        "DOMAIN-SUFFIX": 36
       },
       "path": "surge/ai.list",
-      "rules": 41,
-      "sha256": "0ea2e0795325986e5e8559c6b3f0dce77bc4d96e541a4088f232c8670d5dcb8d"
+      "rules": 52,
+      "sha256": "9fde54109af3c5acc059d65873ccf9bcbe702460f6eeda1b3f2dfa48f12f9af0"
     },
     {
       "bytes": 1683,
@@ -393,7 +393,7 @@
       "sha256": "be38d90f3b8d5d0619ff7908c4bfd7fc51080995670c7c1eb2373b5c9106cc84"
     }
   ],
-  "artifactsCommit": "b22098563dba6ab0dd6e6aa04d1de2a37764995f",
-  "privateCommit": "850290382c2d865c427a3bb4be0964da452a47cc",
+  "artifactsCommit": "96578039f01c9bf03152f84340a020be963d0e93",
+  "privateCommit": "0790acefbfeba90292c476cd5d40ef607bd865f9",
   "schema": 1
 }
