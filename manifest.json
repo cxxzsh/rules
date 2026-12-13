@@ -85,14 +85,13 @@
       "sha256": "8ed17576b30e5711befedfb0ece5bdf1e7967790e80dd7b8be03839918bfe900"
     },
     {
-      "bytes": 386,
+      "bytes": 360,
       "kinds": {
-        "DOMAIN-KEYWORD": 1,
         "DOMAIN-SUFFIX": 11
       },
       "path": "clash/finance.yaml",
-      "rules": 12,
-      "sha256": "65ba30446d2d2832d7324d8e86ea37cd6147587d1e355be2527e316f8c1c0439"
+      "rules": 11,
+      "sha256": "29077192b07bc3f5155a226a27b5e8bbfb683abca3609657761f2710711a47d5"
     },
     {
       "bytes": 845,
@@ -212,13 +211,14 @@
       "sha256": "ffa4d1d3e8649965e529c1c570d8add75a0d6f70aa8503ece8add841ce48c0e7"
     },
     {
-      "bytes": 571,
+      "bytes": 597,
       "kinds": {
+        "DOMAIN-KEYWORD": 1,
         "DOMAIN-SUFFIX": 18
       },
       "path": "clash/us.yaml",
-      "rules": 18,
-      "sha256": "cd63432df7d05c9e842176f49c34f148709d5d912a933b25639515d486689755"
+      "rules": 19,
+      "sha256": "cb70b3c90a5e81dd2f7a69b1f562deceb814544629db30a32e1fa8b423e814ba"
     },
     {
       "bytes": 26417,
@@ -228,7 +228,7 @@
       },
       "path": "surge/ads.list",
       "rules": 873,
-      "sha256": "6b60589224d318f56274c145e6e875999dc7306e5f463e6c951fd8b9060dce58"
+      "sha256": "b096077a5f0a847fa8f28bc4c6cfda216a17d26e48825bb085e1b40044e0adc0"
     },
     {
       "bytes": 2473,
@@ -260,7 +260,7 @@
       },
       "path": "surge/apple.list",
       "rules": 1669,
-      "sha256": "04ec692cdd703baf6de3125d4a75b42a0f8575217cb4ea5a755a2b6bd0d0aa13"
+      "sha256": "b21c26ef6a296661b15473d626197404d76798c1e1ee32d42a194e44154087bb"
     },
     {
       "bytes": 1505591,
@@ -270,7 +270,7 @@
       },
       "path": "surge/china.list",
       "rules": 110320,
-      "sha256": "9deba08f13d7d3119c23d3896af423d265e8471816bfe922cc819947eeb9737c"
+      "sha256": "09350735af061c787458936014473536665a1e2b01d141fe39910664edbc4442"
     },
     {
       "bytes": 546,
@@ -291,14 +291,13 @@
       "sha256": "afbedd6800f929520efa8f676abd78990bc2680ded4009bead8c62a0f2ed6e65"
     },
     {
-      "bytes": 388,
+      "bytes": 366,
       "kinds": {
-        "DOMAIN-KEYWORD": 1,
         "DOMAIN-SUFFIX": 11
       },
       "path": "surge/finance.list",
-      "rules": 12,
-      "sha256": "388a05cf1ad54f73ab11fcfac7ef8e3a05e254f9e80d19398cbab28c72c99081"
+      "rules": 11,
+      "sha256": "1ab6460bb4ded0cf40559f6e5aa360f5181bd943a6d203197d60c39a09b895af"
     },
     {
       "bytes": 2605,
@@ -336,7 +335,7 @@
       },
       "path": "surge/google.list",
       "rules": 846,
-      "sha256": "15d7e41e335cd42cc6358852ed250f60026396465bd2ed4ca595fabde6ba8a16"
+      "sha256": "c634dd49f72ce6b50ff6cb34f43b8f66a2eec8737b1d958275486ee946b76883"
     },
     {
       "bytes": 42544,
@@ -348,7 +347,7 @@
       },
       "path": "surge/media.list",
       "rules": 1365,
-      "sha256": "432f068a6ede4c1c5c703429bc6955caba164f7c3ce53c570ced1870c76a79b1"
+      "sha256": "e0c1e5833168f179525524009211aaed3551a085a85d62784edc69a1be9dcba6"
     },
     {
       "bytes": 21621,
@@ -359,7 +358,7 @@
       },
       "path": "surge/microsoft.list",
       "rules": 689,
-      "sha256": "cbef904050471c0bee5a55fc8c8f6c2f27b0354a6bba9f8f297a56db70c6b65a"
+      "sha256": "51c1c86f867774b4d0ed29c950c4dbd4e2212585be6fd30e9a14c461dfc92e8d"
     },
     {
       "bytes": 680,
@@ -393,17 +392,18 @@
       "sha256": "5349459a89c43285cd68e3812818bb57780d363858d1fffd4cb772c07f4f980b"
     },
     {
-      "bytes": 549,
+      "bytes": 571,
       "kinds": {
+        "DOMAIN-KEYWORD": 1,
         "DOMAIN-SUFFIX": 18
       },
       "path": "surge/us.list",
-      "rules": 18,
-      "sha256": "1d0e38c4b85c1ca99d17c0a71bf8b018a609a0fe647a056eaaf3473108c8b5d8"
+      "rules": 19,
+      "sha256": "9b16767b1927271533758ba4abfb618d6d9ab5e2cb6ccbc0b3e644d72351e15a"
     }
   ],
-  "artifactsCommit": "31d81e0c9a2861d163b190eb9f33ccc2d5786965",
-  "privateCommit": "5492fb86e98d24bcf14f9dc545fd079d237461fa",
+  "artifactsCommit": "2529b17a527319ae8e319efb3383f2f169628378",
+  "privateCommit": "d33a7bcdfd10c0dcff9cd219ce9f7d84a322781e",
   "ruleOrder": [
     "finance",
     "direct",
