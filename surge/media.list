@@ -1031,6 +1031,8 @@ DOMAIN-SUFFIX,whatsappbrand.com
 DOMAIN,developers.facebook.com
 DOMAIN-SUFFIX,atmeta.com
 DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,threads.com
+DOMAIN-SUFFIX,threads.net
 DOMAIN-SUFFIX,accountkit.com
 DOMAIN-SUFFIX,atscaleconference.com
 DOMAIN-SUFFIX,botorch.org
@@ -1098,8 +1100,6 @@ DOMAIN-SUFFIX,oculusforbusiness.com
 DOMAIN-SUFFIX,oculusrift.com
 DOMAIN-SUFFIX,oculusvr.com
 DOMAIN-SUFFIX,powersunitedvr.com
-DOMAIN-SUFFIX,threads.com
-DOMAIN-SUFFIX,threads.net
 IP-CIDR,9.187.0.0/16,no-resolve
 IP-CIDR,9.188.0.0/16,no-resolve
 IP-CIDR,23.246.0.0/18,no-resolve
