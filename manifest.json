@@ -42,14 +42,14 @@
       "sha256": "db76a1f1dbca8050a843c4c969c5964298a2ce1018862430ed2fd3e6aa5d4142"
     },
     {
-      "bytes": 16568,
+      "bytes": 16623,
       "kinds": {
-        "DOMAIN": 251,
+        "DOMAIN": 253,
         "DOMAIN-SUFFIX": 1416
       },
       "path": "clash/apple.mrs",
-      "rules": 1667,
-      "sha256": "6f74785a97fc5e22b9cd722df4a53fb6cf103893d086038c3d412ab2586d57a4"
+      "rules": 1669,
+      "sha256": "3ef278af060c19c3b15e6d0692b27736f159cfe4002406c459b0811f6e7b7b41"
     },
     {
       "bytes": 534010,
@@ -228,7 +228,7 @@
       },
       "path": "surge/ads.list",
       "rules": 872,
-      "sha256": "a44455033c68ab383764d402071d6fadded58f1bbd5bac023c629dc8cdc95430"
+      "sha256": "b7e888dd29e3f40f39c2b91ab451511522c40038631c671374b85c0804822e00"
     },
     {
       "bytes": 2473,
@@ -251,16 +251,16 @@
       "sha256": "59b76b031a2002ec008fdce1464124f514ab5dbe99d783b44aaac711e31f37f2"
     },
     {
-      "bytes": 53422,
+      "bytes": 53490,
       "kinds": {
-        "DOMAIN": 251,
+        "DOMAIN": 253,
         "DOMAIN-SUFFIX": 1416,
         "IP-CIDR": 1,
         "IP-CIDR6": 1
       },
       "path": "surge/apple.list",
-      "rules": 1669,
-      "sha256": "98ed2f5ab58397f59ee4232673baf9e391512347f38dbeed619e004518b43f91"
+      "rules": 1671,
+      "sha256": "e66bd6ef282f3e8a9494ce5c27f05273dff2b589b5cfac7cac21085519b0a6ce"
     },
     {
       "bytes": 1505591,
@@ -270,7 +270,7 @@
       },
       "path": "surge/china.list",
       "rules": 110320,
-      "sha256": "1f69c4138c0eaf28e3e7faaa79f12cefffdb35867094d7e1b63bc4fc2a9fdac4"
+      "sha256": "a1b5ec607a8e1e690dbbb4e77452a5f700ec3fcae9c2d24c2452dfd680db27a9"
     },
     {
       "bytes": 546,
@@ -335,7 +335,7 @@
       },
       "path": "surge/google.list",
       "rules": 847,
-      "sha256": "b500c7173f7d453d26a61a265c625e2fef4e783eafc4d4cacd65083b56670c48"
+      "sha256": "9d07de097ee0c7a4de6b07193588d24792cbde0bbbbf1c12993ddae3b6126286"
     },
     {
       "bytes": 42657,
@@ -347,7 +347,7 @@
       },
       "path": "surge/media.list",
       "rules": 1368,
-      "sha256": "57098d8a17d77a34bc3794a4781fafdfd4a704060c043d7ab7ce0ba2bd61af5d"
+      "sha256": "e6155744a9c8d3aabe15ba1950f263725ffa5e63592e7d7616a49b94624f7f50"
     },
     {
       "bytes": 21621,
@@ -358,7 +358,7 @@
       },
       "path": "surge/microsoft.list",
       "rules": 689,
-      "sha256": "91f33a7d180fe92f6dbaacdffbb0bec5f23a517ce91b27f4d8ce938553259464"
+      "sha256": "0fbe2fdfe098c268f15d95225667ece13598806d5556c62e416ed3d86cd5e47c"
     },
     {
       "bytes": 680,
@@ -402,8 +402,8 @@
       "sha256": "9b16767b1927271533758ba4abfb618d6d9ab5e2cb6ccbc0b3e644d72351e15a"
     }
   ],
-  "artifactsCommit": "2cf158b8bf806da22a837e51cad48a5c6ebe37be",
-  "privateCommit": "fbed74752f76d9a7951c188eafe1f85abf52d76a",
+  "artifactsCommit": "fcba35a48442f307cc177cded983ddbeb2737049",
+  "privateCommit": "97ff14a3aa5fbeb0822d97c411223a85ea4e11cf",
   "ruleOrder": [
     "finance",
     "direct",
